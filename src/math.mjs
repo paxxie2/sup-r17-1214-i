@@ -8,3 +8,5 @@ export const clamp = (n, lo, hi) => {
   if (n > hi) return hi;
   return n;
 };
+
+export const clampPercent = (n) => clamp(n, 0, 100);
